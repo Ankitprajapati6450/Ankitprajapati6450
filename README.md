@@ -1,5 +1,16 @@
 # 💫 About Me:
-Hi, I'm Ankit 👋<br><br>Full Stack Developer | MERN Stack | React.js | Node.js<br><br>I'm a Final Year B.Tech Computer Science student passionate about building scalable web applications and solving real-world problems through technology. I enjoy creating modern, user-friendly, and efficient digital experiences while continuously learning new tools and technologies.<br><br>My primary tech stack includes React.js, Node.js, Express.js, MongoDB, and JavaScript. Through academic and personal projects, I have gained hands-on experience in full-stack development, REST API development, database management, authentication systems, and deploying applications to production environments.<br><br>I enjoy working on projects that challenge me to think about performance, scalability, and clean architecture. Alongside development, I am actively strengthening my understanding of Data Structures & Algorithms, System Design, and Software Engineering principles.<br><br>Currently, I am focused on enhancing my backend development skills, exploring modern web technologies, and building projects that create real value for users.<br><br>Always open to learning, collaborating on exciting projects, and connecting with fellow developers. Let's build something amazing together! 🚀<br>
+Hi, I'm Ankit 👋
+
+Full Stack Developer | MERN Stack | React.js | Node.js
+
+I'm a B.Tech Computer Science graduate currently gaining industry experience as a Full Stack Developer Intern. I’m passionate about building scalable, user-friendly web applications and solving real-world problems through technology.
+
+My tech stack includes React.js, Node.js, Express.js, MongoDB, and JavaScript. I have hands-on experience in full-stack development, REST APIs, database management, authentication, and building practical web applications through my projects and internship.
+
+Currently, I'm focused on strengthening my backend and full-stack development skills, exploring modern web technologies, and continuously improving my knowledge of DSA and software engineering.
+
+Always open to learning, collaborating, and building meaningful products. 🚀
+ 🚀<br>
 
 
 ## 🌐 Socials:
